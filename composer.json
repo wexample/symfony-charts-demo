@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-charts-demo",
   "description": "Demo pages of symfony-charts",
-  "version": "2.0.50",
+  "version": "2.0.51",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -24,7 +24,7 @@
     "php": ">=8.5",
     "wexample/symfony-charts": ">=6.0.0",
     "wexample/symfony-charts-ds": ">=10.0.0",
-    "wexample/symfony-design-system": ">=59.0.0",
+    "wexample/symfony-design-system": ">=60.0.0",
     "wexample/symfony-helpers": ">=19.3.0",
     "wexample/symfony-loader": ">=35.0.0"
   },
