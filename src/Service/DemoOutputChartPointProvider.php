@@ -24,9 +24,19 @@ class DemoOutputChartPointProvider implements ChartPointProviderInterface
         return 'demo-output';
     }
 
-    public function getPoints(Request $request): iterable
+    public function getParameters(Request $request): array
     {
-        $locale = $request->getLocale();
+        return ['locale' => $request->getLocale()];
+    }
+
+    public function denyUnlessGranted(array $parameters): void
+    {
+        // Demo figures: anyone's.
+    }
+
+    public function compute(array $parameters): iterable
+    {
+        $locale = $parameters['locale'];
         $names = self::NAMES[substr($locale, 0, 2)] ?? self::NAMES['en'];
         $months = ChartsDemoDataHelper::months($locale, 12);
 
