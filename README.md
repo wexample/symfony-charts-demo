@@ -1,6 +1,6 @@
 # symfony-charts-demo
 
-Version: 3.0.4
+Version: 3.0.5
 
 Demo pages of symfony-charts
 
